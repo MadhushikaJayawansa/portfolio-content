@@ -1,14 +1,23 @@
-# Skills
+# Skills & Toolkit
 
-## Data Analysis & Languages
-- SQL (PostgreSQL, MySQL, BigQuery), Python, Pandas, NumPy, SciPy, Excel (Power Query, Pivot Tables)
+## Technical Capabilities
 
-## BI & Data Visualization
-- Power BI (DAX, Power Query), Tableau, Looker Studio, Matplotlib, Seaborn, Plotly
+### 📊 Data Analysis & Programming
 
-## Databases & Data Engineering
-- PostgreSQL, Snowflake, Google BigQuery, dbt, Apache Airflow (Basics)
+SQL (PostgreSQL · MySQL) · Python · Pandas · NumPy · Excel (Power Query · Pivot Tables)
 
-## Analytics & Statistics
-- A/B Testing, Hypothesis Testing, Cohort Analysis, Funnel Analysis, Regression Modeling, KPI Design
+### 📈 Business Intelligence & Visualization
 
+Power BI (DAX · Power Query) · Tableau · Looker Studio · Matplotlib
+
+### 🗄️ Databases & Development Tools
+
+PostgreSQL · MySQL · Google Colab · Jupyter Notebook · VS Code · Git · GitHub
+
+### 📉 Statistics & Analytical Methods
+
+Exploratory Data Analysis (EDA) · Descriptive Statistics · Correlation Analysis · Hypothesis Testing · Spearman Correlation · Regression Analysis · KPI Development · Data Cleaning
+
+### 📋 Business & Analytical Skills
+
+Business Problem Solving · Data Storytelling · Dashboard Development · Quantitative Research · Data-Driven Decision Making
