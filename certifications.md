@@ -8,6 +8,7 @@ Developed foundational skills in data analysis, data cleaning, data visualizatio
 
 ### Computer Application Assistant (NVQ Level 3)
 **Vocational Education Commission .Nov 2023**
+
 Credential ID - P08/0081000040 
 
 Gained practical knowledge of computer applications, including Microsoft Office, document preparation, spreadsheet management, presentation creation, and email communication.
