@@ -1,6 +1,20 @@
 # Education
 
-## B.Sc. in Data Science & Analytics | University Name | 2019 – 2023
-- Specialized in Applied Statistics, Database Management, and Business Intelligence.
-- Capstone Project: Customer Retention & Churn Forecasting using Python and SQL.
+## Academic Background
+
+### B.Sc. (Hons) Business Information Systems
+
+**2024 – 2026**
+
+Cardiff Metropolitan University
+
+**First Class Honours**
+    
+### Higher Diploma in Software Engineering
+
+**2022 – 2024**
+
+### G.C.E. Advanced Level – Physical Science Stream
+
+**2021 (2022)**
 
