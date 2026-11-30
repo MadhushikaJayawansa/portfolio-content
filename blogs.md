@@ -1,15 +1,13 @@
 # Blogs
 
-## How I Structure SQL Queries for 5M+ Row Churn Analysis | SQL | 2026-10-14 | 5 min read
-Breaking down a real-world retention query using CTEs, window functions, and index-friendly date filters to cut execution time from 40 seconds to under 2 seconds.
+# Building an End-to-End Airbnb Analytics Solution with Python, Snowflake, SQL and Power BI
+Sep 3, 2026
 
-First, avoid wrapping indexed timestamp columns in functions inside `WHERE` clauses. Instead, use half-open date ranges (`>=` and `<`) and pre-aggregate user events in a CTE before joining customer metadata.
+ An exploration of how to simulate a real-world Business Intelligence workflow from understanding business requirements and profiling raw data to building a data warehouse and delivering insights through an interactive dashboard. This article walks through the process of transforming raw Airbnb data into meaningful business insights.
 
-## Designing Executive Power BI Dashboards People Actually Use | Power BI | 2026-09-28 | 4 min read
-Why 5-KPI summary cards, consistent color restraint, and clear variance indicators outperform cluttered 20-chart reports every time.
+# Understanding the Software Development Life Cycle (SDLC) 
+May 3, 2025
 
-Executives rarely need 15 filters on page one. Start with the 3–5 North Star metrics, show month-over-month delta clearly, and move granular slice-and-dice tables to drill-through pages.
+## A Beginner’s Guide for Aspiring Project Managers
 
-## A/B Testing Pitfalls: Peeking & Sample Ratio Mismatch | Statistics | 2026-08-19 | 6 min read
-A practical checklist I run before calling any product experiment a winner—covering SRM checks, power calculations, and novelty effects.
-
+A beginner-friendly introduction to the Software Development Life Cycle (SDLC), explaining how software projects progress from initial planning and requirements gathering to development, testing, deployment, and maintenance. This article explores the key stages of SDLC and their importance in delivering successful software projects.
