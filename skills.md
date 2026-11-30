@@ -1,4 +1,3 @@
-# Skills & Toolkit
 
 ### 📊 Data Analysis & Programming
 SQL (PostgreSQL · MySQL) · Python · Pandas · NumPy · Excel (Power Query · Pivot Tables)
