@@ -1,6 +1,17 @@
-Hi, I'm **xyz**, a **Data Analyst** passionate about transforming raw, messy datasets into clear business insights and executive-ready dashboards.
+# Hi, I'm Madhushika Jayawansa 👋
 
-- **Core Focus:** Exploratory Data Analysis (EDA), KPI reporting, A/B testing, and automated ETL/BI workflows
-- **Approach:** Combining strong SQL and Python fundamentals with clean visual storytelling in Power BI and Tableau
-- **Goal:** Helping product, finance, and operations teams make faster, evidence-backed decisions
+### Data Analytics
 
+I'm a Business Information Systems graduate with a passion for making data meaningful. I enjoy turning raw datasets into clear insights, uncovering patterns, and exploring how data can help businesses make better decisions.
+
+**What I do:**
+
+- Explore and analyze data to uncover trends and patterns.
+    
+- Use SQL and Python to clean, process, and investigate datasets.
+    
+- Create interactive dashboards and meaningful visualizations.
+    
+- Apply statistical methods to understand business problems.
+
+_Curious about data. Focused on insights. Driven by impact._
