@@ -1,7 +1,5 @@
 # Education
 
-## Academic Background
-
 ### B.Sc. (Hons) Business Information Systems   
 **2024 – 2026**
 Cardiff Metropolitan Universit
